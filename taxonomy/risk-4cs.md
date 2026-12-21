@@ -37,4 +37,5 @@ segurança prática mais aparecem no catálogo.
 A categoria principal não esgota o assunto da fonte. O detalhamento
 fica por conta dos temas de `topic_tags`, descritos em
 `taxonomy/topics.md`, e a relação com as perguntas do questionário
-está no mapa de cobertura.
+está registrada no catálogo, na coluna
+`perguntas_formulario_relacionadas`.

@@ -23,9 +23,8 @@ Primeira versão pública do catálogo. Reúne 51 fontes candidatas ao
 corpus do FDTN, com metadados de origem, licença, tema, público,
 faixa etária e relação com o questionário de pais e responsáveis,
 além da classificação de importância de cada fonte para a cobertura
-temática. Acompanham o esquema de metadados em texto e o mapa que
-relaciona perguntas e opções do questionário às fontes
-correspondentes, com as lacunas de cobertura registradas de forma
-explícita. As tabelas da TIC Kids Online Brasil 2025, unidades de
+temática. Acompanha o esquema de metadados em texto, e a relação
+de cada fonte com as perguntas do questionário fica registrada no
+próprio catálogo. As tabelas da TIC Kids Online Brasil 2025, unidades de
 crianças e adolescentes e de pais e responsáveis, ficam arquivadas
 no repositório como linha de base nacional.

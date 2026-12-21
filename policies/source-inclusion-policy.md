@@ -6,8 +6,8 @@ entender sobre proteção no ambiente digital e uso responsável de
 inteligência artificial. O critério de cobertura adotado é que cada
 tema abordado no questionário de necessidades das famílias tenha ao
 menos uma fonte correspondente no corpus. Tema sem fonte
-correspondente não é disfarçado: fica registrado como lacuna no
-mapa de cobertura, até que a curadoria encontre material adequado.
+correspondente não é disfarçado: fica registrado como lacuna,
+até que a curadoria encontre material adequado.
 
 Na escolha entre fontes sobre o mesmo assunto, a preferência é pela
 fonte primária e oficial. Legislação é catalogada a partir do texto
