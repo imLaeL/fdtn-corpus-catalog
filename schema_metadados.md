@@ -1,6 +1,6 @@
 # Schema de metadados do catálogo de fontes do FDTN
 
-Baseado na Seção 8 da proposta de pesquisa (modelo mínimo de metadados + campos adicionais v2). Cada linha de `catalogo_fontes.csv` é uma fonte candidata ao corpus.
+Modelo de metadados adotado pelo projeto para a descrição das fontes candidatas ao corpus. Cada linha de `catalogo_fontes.csv` corresponde a uma fonte.
 
 ## Campos
 
@@ -28,10 +28,11 @@ Baseado na Seção 8 da proposta de pesquisa (modelo mínimo de metadados + camp
 | `importancia` | vocabulário | `essencial`, `importante` ou `complementar`, segundo o critério abaixo. |
 | `perguntas_formulario_relacionadas` | lista separada por `;` | Perguntas/opções do questionário de pais que a fonte cobre (ex.: `P6-conteudo`, `P7-eca-digital`, `P9-faixa-etaria`). |
 | `justificativa` | texto curto | Por que a fonte entra, ligada a pergunta do formulário ou requisito do artigo/mestrado. |
-| `reviewer` | texto | Responsável pela revisão; vazio até revisão humana. |
-| `review_date` | data | Data da revisão; vazio até revisão humana. |
-| `content_hash` | texto | Hash do conteúdo quando tecnicamente adequado; vazio nesta fase de catálogo. |
-| `extraction_quality` | texto | Qualidade de extração e observações; `nao_extraido` nesta fase. |
+| `reviewer` | texto | Responsável pela revisão humana da fonte; preenchido após a revisão. |
+| `review_date` | data | Data da revisão humana; preenchida após a revisão. |
+| `content_hash` | texto | Hash do conteúdo, quando tecnicamente adequado e após a incorporação ao corpus. |
+| `extraction_quality` | texto | Qualidade de extração e observações; `nao_extraido` enquanto o texto não for incorporado ao corpus. |
+| `status_no_corpus` | vocabulário | Situação da fonte em relação ao corpus: `candidato_texto_integral`, `somente_metadados_e_resumo`, `tabelas_no_repositorio` ou `catalogado_sem_incorporacao`. |
 
 ## Critério de importância
 
@@ -49,5 +50,5 @@ Derivado dos 4Cs e dos temas da Declaração Conjunta sobre IA e Direitos da Cri
 
 - Fonte sem licença de redistribuição: guardar só metadados, link e resumo próprio.
 - Tradução própria sempre marcada `traducao_propria` e como não oficial.
-- Não inventar data, licença ou vigência: usar `a verificar` e registrar em pendências.
+- Datas, licenças e vigência não confirmadas são registradas como `a verificar`, sem preenchimento por inferência.
 - Nenhum dado pessoal nem resposta individual do questionário entra neste repositório; só agregados, quando necessário.

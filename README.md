@@ -10,13 +10,13 @@ Este repositório **não** é o corpus em si nem a ferramenta. Ele guarda o inve
 |---|---|
 | `catalogo_fontes.csv` | Uma linha por fonte, com metadados, importância (essencial, importante ou complementar), perguntas do formulário relacionadas e justificativa de inclusão. |
 | `schema_metadados.md` | Definição dos campos do catálogo e vocabulário controlado de temas. |
-| `mapa_formulario_corpus.md` | Ligação entre cada pergunta/opção do questionário de pais e os temas/fontes que o corpus precisa cobrir, com lacunas identificadas. |
+| `mapa_formulario_corpus.md` | Relação entre cada pergunta e opção do questionário de pais e responsáveis e os temas e fontes de cobertura do corpus, com as lacunas identificadas. |
 | `tic_kids_online_brasil_2025_criancas_tabelas_xlsx_v1.0/` | Tabelas de resultados da TIC Kids Online Brasil 2025, unidade crianças e adolescentes (Cetic.br/NIC.br, CC BY 4.0). |
 | `tic_kids_online_brasil_2025_pais_tabelas_xlsx_v1.0/` | Tabelas de resultados da TIC Kids Online Brasil 2025, unidade pais e responsáveis (Cetic.br/NIC.br, CC BY 4.0). |
 
 ## Princípio de seleção
 
-Seguindo a orientação da pesquisa: **tudo o que foi mencionado no questionário de pais precisa estar no corpus**, para a IA conseguir explorar a base e responder a partir dela. Cada fonte do catálogo indica quais perguntas/opções do formulário ela cobre. Temas do questionário sem fonte correspondente são registrados como lacunas em `mapa_formulario_corpus.md`, não preenchidos com conhecimento geral do modelo.
+O catálogo adota como critério de cobertura que cada tema abordado no questionário de pais e responsáveis tenha ao menos uma fonte correspondente no corpus, de modo que a base documental sustente respostas sobre todos os tópicos levantados, com citações verificáveis. Cada fonte catalogada indica as perguntas e opções do questionário às quais se relaciona. Temas sem fonte correspondente são registrados como lacunas em `mapa_formulario_corpus.md`, a serem supridas pela curadoria, e não por conhecimento geral do modelo de linguagem.
 
 ## Direitos autorais e redistribuição
 
@@ -40,8 +40,8 @@ Os dados e documentos originais deste repositório (catálogo, schema e mapa) s�
 
 Recurso educacional e de pesquisa. Não é aconselhamento jurídico, clínico ou emergencial, nem substitui pais, escolas, instituições públicas ou especialistas. Em situações de risco, os canais oficiais de denúncia e apoio devem ser os indicados pelas fontes oficiais catalogadas e verificados por pessoas.
 
-## Etapa futura: conteúdo das fontes
+## Escopo deste repositório
 
-Conforme a Seção 25 da proposta de pesquisa, este repositório publica nesta fase apenas o catálogo: esquema de metadados, inventário CSV e mapa formulário-corpus, além das tabelas da TIC Kids já presentes. O conteúdo integral das fontes (corpus em si) é etapa posterior do projeto, ainda não publicada aqui.
+Este repositório reúne o catálogo de fontes: esquema de metadados, inventário em CSV, mapa de cobertura do questionário e as tabelas da TIC Kids Online Brasil 2025. O conteúdo integral das fontes catalogadas não integra este repositório; sua eventual incorporação ao corpus depende de verificação de licença e de revisão humana, fonte a fonte.
 
-A coluna `arquivo_local` de `catalogo_fontes.csv` registra apenas a referência da preparação local de revisão das fontes essenciais; ela não indica arquivos presentes neste repositório. A publicação de qualquer documento integral depende de decisão dos responsáveis pela pesquisa e de verificação de licença e revisão humana, fonte a fonte. Nada neste repositório afirma que a ferramenta esteja implementada, validada ou disponível ao público.
+A coluna `status_no_corpus` de `catalogo_fontes.csv` indica a situação de cada fonte em relação ao corpus: candidata a texto integral, restrita a metadados e resumo, representada pelas tabelas aqui arquivadas ou apenas catalogada, sem incorporação. Nada neste repositório afirma que a ferramenta esteja implementada, validada ou disponível ao público.
