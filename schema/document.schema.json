@@ -1,0 +1,267 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/imLaeL/fdtn-corpus-catalog/blob/main/schema/document.schema.json",
+  "title": "Registro de fonte do catálogo do FDTN",
+  "description": "Estrutura de metadados de uma fonte catalogada para o corpus do Família Digital / Family Digital Trust Navigator (FDTN). Cada registro corresponde a uma linha de catalogo_fontes.csv. Campos de lista são registrados no CSV em uma única célula, com valores separados por ponto e vírgula.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "document_id",
+    "title",
+    "issuing_organization",
+    "source_url",
+    "source_type",
+    "jurisdiction",
+    "topic_tags",
+    "audience",
+    "publication_date",
+    "last_checked",
+    "version_or_status",
+    "language",
+    "license_or_reuse_terms",
+    "risk_4c",
+    "ai_specific",
+    "translation_status",
+    "importancia",
+    "justificativa",
+    "extraction_quality",
+    "status_no_corpus"
+  ],
+  "properties": {
+    "document_id": {
+      "type": "string",
+      "description": "Identificador único e estável da fonte, com prefixo por coleção. Não deve ser reutilizado após remoção.",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "title": {
+      "type": "string",
+      "description": "Título oficial do documento ou da página.",
+      "minLength": 1
+    },
+    "issuing_organization": {
+      "type": "string",
+      "description": "Instituição emissora da fonte.",
+      "minLength": 1
+    },
+    "source_url": {
+      "type": "string",
+      "description": "Endereço original verificado da fonte.",
+      "format": "uri",
+      "pattern": "^https?://"
+    },
+    "source_type": {
+      "type": "string",
+      "description": "Tipo documental da fonte, segundo vocabulário controlado.",
+      "enum": [
+        "lei",
+        "decreto",
+        "regulamento",
+        "orientacao_oficial",
+        "diretriz",
+        "policy_brief",
+        "declaracao",
+        "curso",
+        "material_educativo",
+        "pesquisa",
+        "base_de_dados",
+        "norma_tecnica",
+        "artigo_academico",
+        "pagina_institucional",
+        "evento"
+      ]
+    },
+    "jurisdiction": {
+      "type": "string",
+      "description": "Âmbito jurisdicional ou institucional da fonte.",
+      "enum": [
+        "Brasil",
+        "internacional"
+      ]
+    },
+    "topic_tags": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "conteudo-violento-pornografico",
+          "contato-estranhos",
+          "aliciamento",
+          "cyberbullying",
+          "desinformacao",
+          "golpes",
+          "privacidade-dados",
+          "deepfake",
+          "apego-ia",
+          "ia-tarefas-escolares",
+          "tempo-tela",
+          "ia-generativa",
+          "alfabetizacao-ia",
+          "mediacao-parental",
+          "faixa-etaria",
+          "direitos-digitais",
+          "denuncia-apoio",
+          "verificacao-idade",
+          "seguranca-desde-concepcao",
+          "rag-avaliacao",
+          "educacao-stem",
+          "acesso-conhecimento",
+          "formatos-apoio",
+          "evidencia-pais",
+          "governanca"
+        ]
+      },
+      "uniqueItems": true,
+      "description": "Temas da fonte, segundo vocabulário controlado. No arquivo CSV, os valores são registrados em uma única célula, separados por ponto e vírgula; célula vazia corresponde a lista vazia."
+    },
+    "audience": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "pais",
+          "educadores",
+          "adolescentes",
+          "publico_geral",
+          "profissionais",
+          "formuladores",
+          "industria"
+        ]
+      },
+      "uniqueItems": true,
+      "description": "Públicos aos quais a fonte se destina. No arquivo CSV, os valores são registrados em uma única célula, separados por ponto e vírgula; célula vazia corresponde a lista vazia."
+    },
+    "age_band": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "12-13",
+          "14-15",
+          "16-17",
+          "12-17",
+          "9-17",
+          "9-18"
+        ]
+      },
+      "uniqueItems": true,
+      "description": "Faixa ou faixas etárias indicadas pelo próprio material, quando houver. As faixas do projeto são 12-13, 14-15 e 16-17; faixas originais distintas são preservadas sem equivalência automática. No arquivo CSV, os valores são registrados em uma única célula, separados por ponto e vírgula; célula vazia corresponde a lista vazia."
+    },
+    "publication_date": {
+      "type": "string",
+      "description": "Data ou ano de publicação conhecido, com nota quando a data exigir qualificação. Valor 'a verificar' quando não confirmado.",
+      "minLength": 1
+    },
+    "last_checked": {
+      "type": "string",
+      "description": "Data da verificação mais recente de endereço, versão e vigência, no formato AAAA-MM-DD.",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "version_or_status": {
+      "type": "string",
+      "description": "Situação de vigência, versão ou estado editorial da fonte, com nota quando necessário. Valores de referência: vigente, ativo, publicado, em_desenvolvimento, substituido, revogado e desconhecido.",
+      "minLength": 1
+    },
+    "language": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z]{2}(?:\\s\\(.+\\))?$"
+      },
+      "uniqueItems": true,
+      "description": "Idiomas disponíveis na fonte, em códigos de duas letras, com nota entre parênteses quando a disponibilidade exigir qualificação. No arquivo CSV, os valores são registrados em uma única célula, separados por ponto e vírgula; célula vazia corresponde a lista vazia."
+    },
+    "license_or_reuse_terms": {
+      "type": "string",
+      "description": "Licença ou condições de reutilização da fonte. Quando apenas metadados, link e resumo próprio podem ser mantidos, essa restrição é registrada explicitamente.",
+      "minLength": 1
+    },
+    "risk_4c": {
+      "type": "string",
+      "description": "Categoria principal de risco segundo a taxonomia dos 4Cs, acrescida de 'transversal' para fontes que atravessam categorias.",
+      "enum": [
+        "conteudo",
+        "contato",
+        "conduta",
+        "contrato_consumo",
+        "transversal"
+      ]
+    },
+    "ai_specific": {
+      "type": "string",
+      "description": "Indica se a fonte trata explicitamente de inteligência artificial.",
+      "enum": [
+        "sim",
+        "nao"
+      ]
+    },
+    "crc_reference": {
+      "type": "string",
+      "description": "Dispositivo da Convenção sobre os Direitos da Criança ou do Comentário Geral nº 25 relacionado à fonte, quando houver. Vazio quando não aplicável."
+    },
+    "translation_status": {
+      "type": "string",
+      "description": "Situação de tradução do material catalogado. Tradução própria é sempre identificada como não oficial.",
+      "enum": [
+        "original",
+        "traducao_oficial",
+        "traducao_propria"
+      ]
+    },
+    "attribution_note": {
+      "type": "string",
+      "description": "Atribuição exigida pela licença e descrição de alterações, quando aplicável. Vazio quando não houver exigência registrada."
+    },
+    "importancia": {
+      "type": "string",
+      "description": "Grau de importância da fonte para a cobertura do corpus, segundo critério metodológico do catálogo.",
+      "enum": [
+        "essencial",
+        "importante",
+        "complementar"
+      ]
+    },
+    "perguntas_formulario_relacionadas": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^P(?:[1-9]|10)(?:-[a-z0-9]+(?:-[a-z0-9]+)*)?$"
+      },
+      "uniqueItems": true,
+      "description": "Perguntas e opções do questionário de pais e responsáveis cobertas pela fonte. No arquivo CSV, os valores são registrados em uma única célula, separados por ponto e vírgula; célula vazia corresponde a lista vazia."
+    },
+    "justificativa": {
+      "type": "string",
+      "description": "Razão de inclusão da fonte, ligada a tema do questionário ou a requisito científico do projeto.",
+      "minLength": 1
+    },
+    "reviewer": {
+      "type": "string",
+      "description": "Responsável pela revisão humana da fonte. Vazio até a conclusão da revisão."
+    },
+    "review_date": {
+      "type": "string",
+      "description": "Data da revisão humana, no formato AAAA-MM-DD. Vazio até a conclusão da revisão.",
+      "pattern": "^$|^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "content_hash": {
+      "type": "string",
+      "description": "Hash do conteúdo incorporado ao corpus, quando tecnicamente adequado. Vazio enquanto não houver incorporação."
+    },
+    "extraction_quality": {
+      "type": "string",
+      "description": "Situação e qualidade da extração do conteúdo, com nota quando necessário. Valor 'nao_extraido' enquanto o texto não for incorporado ao corpus.",
+      "minLength": 1
+    },
+    "status_no_corpus": {
+      "type": "string",
+      "description": "Situação da fonte em relação ao corpus.",
+      "enum": [
+        "candidato_texto_integral",
+        "somente_metadados_e_resumo",
+        "tabelas_no_repositorio",
+        "catalogado_sem_incorporacao"
+      ]
+    }
+  }
+}

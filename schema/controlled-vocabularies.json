@@ -1,0 +1,326 @@
+{
+  "versao": "0.2.0",
+  "descricao": "Vocabulários controlados empregados nos metadados do catálogo de fontes do FDTN. Os valores são estáveis: termos em uso não são renomeados sem registro no histórico de versões.",
+  "vocabularios": {
+    "topic_tags": {
+      "descricao": "Temas atribuíveis a cada fonte; uma fonte pode receber vários temas.",
+      "termos": [
+        {
+          "valor": "conteudo-violento-pornografico",
+          "rotulo": "Conteúdo violento ou pornográfico",
+          "definicao": "Exposição a conteúdo violento, sexual ou inadequado à idade."
+        },
+        {
+          "valor": "contato-estranhos",
+          "rotulo": "Contato com estranhos",
+          "definicao": "Interação com pessoas desconhecidas em ambientes digitais."
+        },
+        {
+          "valor": "aliciamento",
+          "rotulo": "Aliciamento",
+          "definicao": "Abordagem, manipulação ou exploração de crianças e adolescentes por terceiros."
+        },
+        {
+          "valor": "cyberbullying",
+          "rotulo": "Cyberbullying",
+          "definicao": "Agressão, humilhação ou exclusão mediada por tecnologias digitais."
+        },
+        {
+          "valor": "desinformacao",
+          "rotulo": "Desinformação",
+          "definicao": "Conteúdo falso ou enganoso e sua circulação."
+        },
+        {
+          "valor": "golpes",
+          "rotulo": "Golpes",
+          "definicao": "Fraudes, engenharia social e práticas enganosas em meios digitais."
+        },
+        {
+          "valor": "privacidade-dados",
+          "rotulo": "Privacidade e dados pessoais",
+          "definicao": "Coleta, uso, compartilhamento e proteção de dados pessoais."
+        },
+        {
+          "valor": "deepfake",
+          "rotulo": "Mídia sintética e deepfakes",
+          "definicao": "Imagens, áudios ou vídeos gerados ou manipulados por IA."
+        },
+        {
+          "valor": "apego-ia",
+          "rotulo": "Apego a sistemas de IA",
+          "definicao": "Vínculo emocional ou dependência em relação a assistentes e companheiros de IA."
+        },
+        {
+          "valor": "ia-tarefas-escolares",
+          "rotulo": "IA em tarefas escolares",
+          "definicao": "Uso de IA na realização de atividades escolares e integridade acadêmica."
+        },
+        {
+          "valor": "tempo-tela",
+          "rotulo": "Tempo de tela",
+          "definicao": "Duração, frequência e equilíbrio do uso de dispositivos e plataformas."
+        },
+        {
+          "valor": "ia-generativa",
+          "rotulo": "IA generativa",
+          "definicao": "Funcionamento, capacidades, limites e riscos de sistemas generativos."
+        },
+        {
+          "valor": "alfabetizacao-ia",
+          "rotulo": "Alfabetização em IA",
+          "definicao": "Compreensão crítica e uso responsável de sistemas de IA."
+        },
+        {
+          "valor": "mediacao-parental",
+          "rotulo": "Mediação parental",
+          "definicao": "Estratégias de acompanhamento, diálogo e orientação por pais e responsáveis."
+        },
+        {
+          "valor": "faixa-etaria",
+          "rotulo": "Faixa etária",
+          "definicao": "Adequação de conteúdo, serviços e orientações por idade e desenvolvimento."
+        },
+        {
+          "valor": "direitos-digitais",
+          "rotulo": "Direitos digitais",
+          "definicao": "Direitos de crianças e adolescentes no ambiente digital."
+        },
+        {
+          "valor": "denuncia-apoio",
+          "rotulo": "Denúncia e apoio",
+          "definicao": "Canais e mecanismos oficiais de denúncia, proteção e apoio."
+        },
+        {
+          "valor": "verificacao-idade",
+          "rotulo": "Verificação e aferição de idade",
+          "definicao": "Mecanismos de confirmação ou estimativa de idade e seus efeitos sobre privacidade."
+        },
+        {
+          "valor": "seguranca-desde-concepcao",
+          "rotulo": "Segurança desde a concepção",
+          "definicao": "Incorporação de proteção e direitos no desenho de produtos e serviços."
+        },
+        {
+          "valor": "rag-avaliacao",
+          "rotulo": "RAG e avaliação",
+          "definicao": "Recuperação aumentada por geração e avaliação de sistemas baseados em fontes."
+        },
+        {
+          "valor": "educacao-stem",
+          "rotulo": "Educação STEM",
+          "definicao": "Atividades e aprendizagem em ciência, tecnologia, engenharia e matemática."
+        },
+        {
+          "valor": "acesso-conhecimento",
+          "rotulo": "Acesso ao conhecimento",
+          "definicao": "Facilidade de encontrar, compreender e aplicar orientação confiável."
+        },
+        {
+          "valor": "formatos-apoio",
+          "rotulo": "Formatos de apoio",
+          "definicao": "Formatos e linguagens de materiais de orientação para famílias."
+        },
+        {
+          "valor": "evidencia-pais",
+          "rotulo": "Evidências sobre pais e responsáveis",
+          "definicao": "Dados e estudos sobre conhecimentos, práticas e necessidades de pais e responsáveis."
+        },
+        {
+          "valor": "governanca",
+          "rotulo": "Governança",
+          "definicao": "Políticas, instituições, normas e responsabilidades compartilhadas."
+        }
+      ]
+    },
+    "risk_4c": {
+      "descricao": "Categoria principal de risco segundo a taxonomia dos 4Cs, acrescida da categoria transversal de catalogação.",
+      "termos": [
+        {
+          "valor": "conteudo",
+          "rotulo": "Conteúdo",
+          "definicao": "Riscos associados ao material ao qual a criança ou o adolescente é exposto."
+        },
+        {
+          "valor": "contato",
+          "rotulo": "Contato",
+          "definicao": "Riscos associados à interação com outras pessoas."
+        },
+        {
+          "valor": "conduta",
+          "rotulo": "Conduta",
+          "definicao": "Riscos associados ao comportamento da própria criança ou do adolescente e de seus pares."
+        },
+        {
+          "valor": "contrato_consumo",
+          "rotulo": "Contrato e consumo",
+          "definicao": "Riscos associados a relações comerciais, contratuais e de exploração econômica."
+        },
+        {
+          "valor": "transversal",
+          "rotulo": "Transversal",
+          "definicao": "Categoria de catalogação para fontes que atravessam mais de uma categoria dos 4Cs ou tratam de condições gerais de proteção."
+        }
+      ]
+    },
+    "age_band": {
+      "descricao": "Faixas etárias do projeto e faixas originais encontradas nas fontes catalogadas. Faixas originais são preservadas sem equivalência automática com as faixas do projeto.",
+      "termos": [
+        {
+          "valor": "12-13",
+          "rotulo": "12 a 13 anos",
+          "definicao": "Faixa etária do projeto."
+        },
+        {
+          "valor": "14-15",
+          "rotulo": "14 a 15 anos",
+          "definicao": "Faixa etária do projeto."
+        },
+        {
+          "valor": "16-17",
+          "rotulo": "16 a 17 anos",
+          "definicao": "Faixa etária do projeto."
+        },
+        {
+          "valor": "12-17",
+          "rotulo": "12 a 17 anos",
+          "definicao": "Faixa indicada pela fonte, correspondente ao conjunto das faixas do projeto."
+        },
+        {
+          "valor": "9-17",
+          "rotulo": "9 a 17 anos",
+          "definicao": "Faixa indicada pela fonte; mais ampla que o recorte do projeto."
+        },
+        {
+          "valor": "9-18",
+          "rotulo": "9 a 18 anos",
+          "definicao": "Faixa indicada pela fonte; mais ampla que o recorte do projeto."
+        }
+      ]
+    },
+    "source_type": {
+      "descricao": "Tipos documentais das fontes catalogadas.",
+      "termos": [
+        {
+          "valor": "lei",
+          "rotulo": "Lei",
+          "definicao": "Texto normativo legal."
+        },
+        {
+          "valor": "decreto",
+          "rotulo": "Decreto",
+          "definicao": "Ato normativo regulamentar."
+        },
+        {
+          "valor": "regulamento",
+          "rotulo": "Regulamento",
+          "definicao": "Norma regulamentar de órgão competente."
+        },
+        {
+          "valor": "orientacao_oficial",
+          "rotulo": "Orientação oficial",
+          "definicao": "Orientação publicada por instituição pública competente."
+        },
+        {
+          "valor": "diretriz",
+          "rotulo": "Diretriz",
+          "definicao": "Diretrizes de proteção, desenho ou conduta."
+        },
+        {
+          "valor": "policy_brief",
+          "rotulo": "Policy brief",
+          "definicao": "Documento sintético de evidências e recomendações de política pública."
+        },
+        {
+          "valor": "declaracao",
+          "rotulo": "Declaração",
+          "definicao": "Declaração institucional ou conjunta."
+        },
+        {
+          "valor": "curso",
+          "rotulo": "Curso",
+          "definicao": "Formação estruturada, presencial ou a distância."
+        },
+        {
+          "valor": "material_educativo",
+          "rotulo": "Material educativo",
+          "definicao": "Cartilha, fascículo ou material de orientação ao público."
+        },
+        {
+          "valor": "pesquisa",
+          "rotulo": "Pesquisa",
+          "definicao": "Estudo ou levantamento de dados."
+        },
+        {
+          "valor": "base_de_dados",
+          "rotulo": "Base de dados",
+          "definicao": "Tabelas, microdados ou conjunto estruturado de dados."
+        },
+        {
+          "valor": "norma_tecnica",
+          "rotulo": "Norma técnica",
+          "definicao": "Norma ou prática recomendada de organismo de normalização."
+        },
+        {
+          "valor": "artigo_academico",
+          "rotulo": "Artigo acadêmico",
+          "definicao": "Publicação científica revisada ou veiculada em periódico."
+        },
+        {
+          "valor": "pagina_institucional",
+          "rotulo": "Página institucional",
+          "definicao": "Página oficial de instituição, programa ou iniciativa."
+        },
+        {
+          "valor": "evento",
+          "rotulo": "Evento",
+          "definicao": "Conferência, oficina ou atividade institucional datada."
+        }
+      ]
+    },
+    "importancia": {
+      "descricao": "Grau de importância da fonte para a cobertura do corpus.",
+      "termos": [
+        {
+          "valor": "essencial",
+          "rotulo": "Essencial",
+          "definicao": "Sem a fonte, algum tema do questionário fica sem cobertura, ou trata-se de recurso citado nominalmente no questionário, ou de fundamento jurídico e institucional brasileiro indispensável."
+        },
+        {
+          "valor": "importante",
+          "rotulo": "Importante",
+          "definicao": "Fonte que aprofunda tema do questionário ou constitui referência internacional ou técnica central, havendo outra fonte para a cobertura básica."
+        },
+        {
+          "valor": "complementar",
+          "rotulo": "Complementar",
+          "definicao": "Fonte de contexto, evidência ou apoio científico, sem ligação direta e indispensável com o questionário."
+        }
+      ]
+    },
+    "status_no_corpus": {
+      "descricao": "Situação da fonte em relação ao corpus.",
+      "termos": [
+        {
+          "valor": "candidato_texto_integral",
+          "rotulo": "Candidato a texto integral",
+          "definicao": "Fonte cuja licença e natureza admitem, em princípio, incorporação integral ao corpus, sujeita a revisão humana."
+        },
+        {
+          "valor": "somente_metadados_e_resumo",
+          "rotulo": "Somente metadados e resumo",
+          "definicao": "Fonte mantida no catálogo apenas com metadados, link e resumo próprio, sem redistribuição do texto integral."
+        },
+        {
+          "valor": "tabelas_no_repositorio",
+          "rotulo": "Tabelas no repositório",
+          "definicao": "Fonte representada neste repositório por suas tabelas de resultados arquivadas."
+        },
+        {
+          "valor": "catalogado_sem_incorporacao",
+          "rotulo": "Catalogado sem incorporação",
+          "definicao": "Fonte registrada no catálogo, ainda sem incorporação de conteúdo ao corpus."
+        }
+      ]
+    }
+  }
+}
