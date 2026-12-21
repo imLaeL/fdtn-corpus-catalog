@@ -28,12 +28,8 @@ organizado. A pasta [`taxonomy/`](taxonomy/topics.md) descreve os
 temas, as categorias de risco dos 4Cs e as faixas etárias adotadas.
 A pasta [`policies/`](policies/source-inclusion-policy.md) reúne os
 critérios de inclusão e exclusão de fontes e as regras de
-licenciamento, revisão e atualização. O
-[`mapa_formulario_corpus.md`](mapa_formulario_corpus.md) relaciona
-cada pergunta e opção do questionário de pais e responsáveis às
-fontes correspondentes e registra as lacunas de cobertura ainda
-abertas. Mudanças entre versões ficam no
-[`CHANGELOG.md`](CHANGELOG.md).
+licenciamento, revisão e atualização. Mudanças entre versões ficam
+no [`CHANGELOG.md`](CHANGELOG.md).
 
 As tabelas da TIC Kids Online Brasil 2025, unidades de crianças e
 adolescentes e de pais e responsáveis (Cetic.br/NIC.br), estão
@@ -50,8 +46,8 @@ correspondente no corpus, de modo que a base documental sustente
 respostas sobre todos os tópicos levantados, com citações
 verificáveis. Cada fonte indica as perguntas e opções às quais se
 relaciona. Tema sem fonte correspondente é registrado como lacuna
-no mapa de cobertura, a ser suprida pela curadoria, e não por
-conhecimento geral do modelo de linguagem.
+de cobertura, a ser suprida pela curadoria, e não por conhecimento
+geral do modelo de linguagem.
 
 ## Direitos autorais
 
