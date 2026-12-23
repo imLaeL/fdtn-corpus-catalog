@@ -20,9 +20,9 @@ novo e o antigo é aposentado, para não quebrar registros anteriores.
 
 `conteudo-violento-pornografico`, `contato-estranhos`,
 `aliciamento`, `cyberbullying`, `desinformacao`, `golpes`,
-`privacidade-dados` e `tempo-tela` cobrem as preocupações mais
-frequentes do questionário. São temas de fonte prática: o que os
-pais encontram em cartilhas, orientações oficiais e diretrizes de
+`privacidade-dados` e `tempo-tela` cobrem preocupações
+contempladas no questionário de pais e responsáveis. São temas
+de fonte prática: o que os pais encontram em cartilhas, orientações oficiais e diretrizes de
 proteção online.
 
 ## Inteligência artificial

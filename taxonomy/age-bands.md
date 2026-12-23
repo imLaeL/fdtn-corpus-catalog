@@ -3,9 +3,9 @@
 O FDTN é voltado a pais e responsáveis por adolescentes de 12 a 17
 anos, e as orientações são pensadas em três faixas: **12–13**,
 **14–15** e **16–17 anos**. A divisão acompanha mudanças reais de
-autonomia, escolaridade e exposição a plataformas, e responde a uma
-demanda direta das famílias: no questionário, orientação adequada à
-faixa etária foi o tipo de apoio mais pedido.
+autonomia, escolaridade e exposição a plataformas ao longo da
+adolescência, de modo que linguagem, exemplos e grau de autonomia
+sugeridos possam ser ajustados a cada faixa.
 
 Isso não significa que toda fonte catalogada use essas faixas. Boa
 parte do material internacional adota recortes próprios, como 9–12,

@@ -7,6 +7,13 @@ acompanhadas pela coluna `last_checked` do próprio catálogo.
 
 ## Não publicado
 
+O catálogo ganha o campo `finalidade`, que distingue as fontes
+destinadas a sustentar respostas às famílias (`corpus_usuario`)
+das fontes de fundamentação do projeto (`fundamentacao`), com o
+critério registrado no esquema de metadados e nos vocabulários
+controlados, cuja versão passa a 0.3.0. A taxonomia recebe
+ajustes editoriais de redação.
+
 Trabalho em curso na organização do repositório. A estrutura de
 pastas passa a separar o esquema de metadados, a taxonomia e as
 políticas de curadoria, que antes estavam resumidas no README e no

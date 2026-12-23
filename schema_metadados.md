@@ -26,6 +26,7 @@ Modelo de metadados adotado pelo projeto para a descrição das fontes candidata
 | `translation_status` | vocabulário | `original`, `traducao_oficial`, `traducao_propria`. |
 | `attribution_note` | texto | Atribuição exigida pela licença e descrição de alterações, quando aplicável. |
 | `importancia` | vocabulário | `essencial`, `importante` ou `complementar`, segundo o critério abaixo. |
+| `finalidade` | vocabulário | `corpus_usuario` ou `fundamentacao`, segundo o critério abaixo. |
 | `perguntas_formulario_relacionadas` | lista separada por `;` | Perguntas/opções do questionário de pais que a fonte cobre (ex.: `P6-conteudo`, `P7-eca-digital`, `P9-faixa-etaria`). |
 | `justificativa` | texto curto | Por que a fonte entra, ligada a pergunta do formulário ou requisito do artigo/mestrado. |
 | `reviewer` | texto | Responsável pela revisão humana da fonte; preenchido após a revisão. |
@@ -33,6 +34,11 @@ Modelo de metadados adotado pelo projeto para a descrição das fontes candidata
 | `content_hash` | texto | Hash do conteúdo, quando tecnicamente adequado e após a incorporação ao corpus. |
 | `extraction_quality` | texto | Qualidade de extração e observações; `nao_extraido` enquanto o texto não for incorporado ao corpus. |
 | `status_no_corpus` | vocabulário | Situação da fonte em relação ao corpus: `candidato_texto_integral`, `somente_metadados_e_resumo`, `tabelas_no_repositorio` ou `catalogado_sem_incorporacao`. |
+
+## Critério de finalidade
+
+- **Corpus do usuário** (`corpus_usuario`): fonte dirigida a pais e responsáveis, ou de orientação prática e jurídica aplicável às famílias, destinada a sustentar respostas ao usuário final. A incorporação efetiva continua dependendo de verificação de licença e de revisão humana, registradas em `status_no_corpus`.
+- **Fundamentação** (`fundamentacao`): norma, literatura, evidência, marco institucional ou referência metodológica que embasa o desenho, a curadoria, a avaliação ou a escrita científica do projeto, sem destinação direta a respostas às famílias. Fontes dirigidas primariamente a formuladores, indústria, profissionais ou educadores entram nesta categoria, ainda que tratem de temas relevantes para as famílias.
 
 ## Critério de importância
 

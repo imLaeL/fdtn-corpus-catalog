@@ -23,6 +23,7 @@
     "ai_specific",
     "translation_status",
     "importancia",
+    "finalidade",
     "justificativa",
     "extraction_quality",
     "status_no_corpus"
@@ -219,6 +220,14 @@
         "essencial",
         "importante",
         "complementar"
+      ]
+    },
+    "finalidade": {
+      "type": "string",
+      "description": "Finalidade da fonte no projeto: 'corpus_usuario' para fontes dirigidas a pais e responsáveis, destinadas a sustentar respostas ao usuário final; 'fundamentacao' para normas, literatura, evidências e marcos que embasam o desenho, a curadoria e a avaliação do projeto.",
+      "enum": [
+        "corpus_usuario",
+        "fundamentacao"
       ]
     },
     "perguntas_formulario_relacionadas": {

@@ -45,9 +45,13 @@ questionário de pais e responsáveis tenha ao menos uma fonte
 correspondente no corpus, de modo que a base documental sustente
 respostas sobre todos os tópicos levantados, com citações
 verificáveis. Cada fonte indica as perguntas e opções às quais se
-relaciona. Tema sem fonte correspondente é registrado como lacuna
-de cobertura, a ser suprida pela curadoria, e não por conhecimento
-geral do modelo de linguagem.
+relaciona e a sua finalidade no projeto: o campo `finalidade`
+separa as fontes destinadas a sustentar respostas às famílias
+(`corpus_usuario`) das fontes de embasamento do desenho, da
+curadoria e da avaliação (`fundamentacao`). Tema sem fonte
+correspondente é registrado como lacuna de cobertura, a ser
+suprida pela curadoria, e não por conhecimento geral do modelo
+de linguagem.
 
 ## Direitos autorais
 

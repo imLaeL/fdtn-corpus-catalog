@@ -11,8 +11,8 @@ deste projeto e não faz parte da taxonomia original.
 
 **Conteúdo** (`conteudo`) diz respeito ao material ao qual a
 criança ou o adolescente é exposto: violência, pornografia,
-desinformação, mídia sintética enganosa. No questionário, é a
-categoria da preocupação mais citada, a exposição a conteúdo
+desinformação, mídia sintética enganosa. No questionário,
+relaciona-se, entre outras, à opção de exposição a conteúdo
 violento ou pornográfico.
 
 **Contato** (`contato`) trata da interação com outras pessoas:
