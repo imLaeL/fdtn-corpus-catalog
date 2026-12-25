@@ -50,11 +50,11 @@ Modelo de metadados adotado pelo projeto para a descrição das fontes candidata
 
 Derivado dos 4Cs e dos temas da Declaração Conjunta sobre IA e Direitos da Criança:
 
-`conteudo-violento-pornografico`, `contato-estranhos`, `aliciamento`, `cyberbullying`, `desinformacao`, `golpes`, `privacidade-dados`, `deepfake`, `apego-ia`, `ia-tarefas-escolares`, `tempo-tela`, `ia-generativa`, `alfabetizacao-ia`, `mediacao-parental`, `faixa-etaria`, `direitos-digitais`, `denuncia-apoio`, `verificacao-idade`, `seguranca-desde-concepcao`, `rag-avaliacao`, `educacao-stem`, `acesso-conhecimento`, `formatos-apoio`, `evidencia-pais`, `governanca`.
+`conteudo-violento-pornografico`, `contato-estranhos`, `aliciamento`, `cyberbullying`, `desinformacao`, `golpes`, `privacidade-dados`, `deepfake`, `apego-ia`, `ia-tarefas-escolares`, `tempo-tela`, `apostas`, `ia-generativa`, `alfabetizacao-ia`, `mediacao-parental`, `faixa-etaria`, `direitos-digitais`, `denuncia-apoio`, `verificacao-idade`, `seguranca-desde-concepcao`, `rag-avaliacao`, `educacao-stem`, `acesso-conhecimento`, `formatos-apoio`, `evidencia-pais`, `governanca`.
 
 ## Regras
 
 - Fonte sem licença de redistribuição: guardar só metadados, link e resumo próprio.
 - Tradução própria sempre marcada `traducao_propria` e como não oficial.
 - Datas, licenças e vigência não confirmadas são registradas como `a verificar`, sem preenchimento por inferência.
-- Nenhum dado pessoal nem resposta individual do questionário entra neste repositório; só agregados, quando necessário.
+- Nenhum dado pessoal, resposta individual ou resultado do questionário entra neste repositório antes da submissão do artigo.

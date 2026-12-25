@@ -14,15 +14,22 @@ critério registrado no esquema de metadados e nos vocabulários
 controlados, cuja versão passa a 0.3.0. A taxonomia recebe
 ajustes editoriais de redação.
 
+Entram fontes brasileiras dirigidas a famílias, canais de denúncia e
+apoio, as traduções em português das diretrizes COP da UIT
+publicadas pela Anatel, relatórios da SaferNet e o livro da TIC Kids
+Online Brasil 2025. O registro das diretrizes da UIT para pais e
+educadores passa a indicar só os idiomas da edição original, já que
+a versão em português ganhou registro próprio. O vocabulário de
+temas recebe o termo `apostas` e passa à versão 0.4.0.
+
 Trabalho em curso na organização do repositório. A estrutura de
 pastas passa a separar o esquema de metadados, a taxonomia e as
 políticas de curadoria, que antes estavam resumidas no README e no
 documento do esquema. Entram também o arquivo de licença, com o
 alcance da CC BY 4.0 delimitado ao material original, e a versão
 legível por máquina do esquema e dos vocabulários controlados. O
-catálogo em si não muda: continua sendo um único CSV com as 51
-fontes, e nenhum conteúdo integral de fonte catalogada foi
-incorporado.
+catálogo continua sendo um único CSV, e nenhum conteúdo integral de
+fonte catalogada foi incorporado.
 
 ## 0.1.0 — 21 de dezembro de 2026
 
