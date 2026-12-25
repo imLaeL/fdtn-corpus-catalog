@@ -1,5 +1,5 @@
 {
-  "versao": "0.3.0",
+  "versao": "0.4.0",
   "descricao": "Vocabulários controlados empregados nos metadados do catálogo de fontes do FDTN. Os valores são estáveis: termos em uso não são renomeados sem registro no histórico de versões.",
   "vocabularios": {
     "topic_tags": {
@@ -59,6 +59,11 @@
           "valor": "tempo-tela",
           "rotulo": "Tempo de tela",
           "definicao": "Duração, frequência e equilíbrio do uso de dispositivos e plataformas."
+        },
+        {
+          "valor": "apostas",
+          "rotulo": "Apostas",
+          "definicao": "Exposição a jogos de apostas on-line, sua divulgação e seu uso por crianças e adolescentes."
         },
         {
           "valor": "ia-generativa",

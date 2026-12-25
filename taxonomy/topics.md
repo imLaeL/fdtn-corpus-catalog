@@ -23,7 +23,10 @@ novo e o antigo é aposentado, para não quebrar registros anteriores.
 `privacidade-dados` e `tempo-tela` cobrem preocupações
 contempladas no questionário de pais e responsáveis. São temas
 de fonte prática: o que os pais encontram em cartilhas, orientações oficiais e diretrizes de
-proteção online.
+proteção online. `apostas` complementa esse grupo: não corresponde a
+uma opção do questionário e entra a partir de evidência nacional e
+de orientação pública sobre a exposição de crianças e adolescentes a
+jogos de apostas.
 
 ## Inteligência artificial
 
