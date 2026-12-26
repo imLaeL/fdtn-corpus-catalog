@@ -5,7 +5,7 @@ registradas por versão. Correções pontuais de metadados, como
 atualização de endereço ou de situação de vigência de uma fonte, são
 acompanhadas pela coluna `last_checked` do próprio catálogo.
 
-## Não publicado
+## 0.2.0 — 28 de dezembro de 2026
 
 O catálogo ganha o campo `finalidade`, que distingue as fontes
 destinadas a sustentar respostas às famílias (`corpus_usuario`)
@@ -17,13 +17,14 @@ ajustes editoriais de redação.
 Entram fontes brasileiras dirigidas a famílias, canais de denúncia e
 apoio, as traduções em português das diretrizes COP da UIT
 publicadas pela Anatel, relatórios da SaferNet e o livro da TIC Kids
-Online Brasil 2025. O registro das diretrizes da UIT para pais e
+Online Brasil 2025. Entra também o Guia sobre Usos da Inteligência
+Artificial na Infância e Adolescência (MJSP/MDHC), com capítulo
+dirigido a famílias. O registro das diretrizes da UIT para pais e
 educadores passa a indicar só os idiomas da edição original, já que
 a versão em português ganhou registro próprio. O vocabulário de
 temas recebe o termo `apostas` e passa à versão 0.4.0.
 
-Trabalho em curso na organização do repositório. A estrutura de
-pastas passa a separar o esquema de metadados, a taxonomia e as
+A estrutura de pastas passa a separar o esquema de metadados, a taxonomia e as
 políticas de curadoria, que antes estavam resumidas no README e no
 documento do esquema. Entram também o arquivo de licença, com o
 alcance da CC BY 4.0 delimitado ao material original, e a versão
