@@ -22,19 +22,19 @@ pip install jsonschema
 
 2. Executar o script
 
-```bash ```
+```bash
 python conferir_catalogo.py
 ```
 
 3. Para sair do venv
 
-```bash ```
+```bash
 deactivate
 ```
 
 4. Saída esperada
 
-```bash ```
+```bash
 Erros de validação: 0
 
 Todas as fontes
