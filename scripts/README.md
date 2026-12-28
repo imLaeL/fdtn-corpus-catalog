@@ -1,15 +1,15 @@
-# Como usar o script
+# Como usar os scripts
 
 
 
 1. Instalar biblioteca
-   
    No windows
 
 ```bash
 python -m venv venv
 venv/Scripts/Activate.ps1
 pip install jsonschema
+pip install openpyxl
 ```
 
        No Linux / Mac
@@ -18,40 +18,33 @@ pip install jsonschema
 python -m venv venv
 source venv/bin/activate
 pip install jsonschema
+pip install openpyxl
 ```
 
-2. Executar o script
+2. Executar o script conferir_catalogo.py
 
-```bash ```
+```bash
 python conferir_catalogo.py
 ```
 
-3. Para sair do venv
+3. Executar o script recortes_tic_kids.py
 
-```bash ```
+```bash
+python recortes_tic_kids.py
+```
+
+
+
+4. Para sair do venv
+
+```
 deactivate
 ```
 
-4. Saída esperada
+5. Saída esperada
 
-```bash ```
-Erros de validação: 0
+```bash
+Todas as fontes Total de fontes: 70 Para pais: 30 Para pais, em português: 23 Para pais, sobre IA: 6 Para pais, em português e sobre IA: 4 ['br-cert-cartilha', 'br-cert-fasciculos', 'br-secom-guia-telas', 'br-mjsp-guia-ia']
 
-Todas as fontes
-  Total de fontes: 70
-  Para pais: 30
-  Para pais, em português: 23
-  Para pais, sobre IA: 6
-  Para pais, em português e sobre IA: 4
-    ['br-cert-cartilha', 'br-cert-fasciculos', 'br-secom-guia-telas', 'br-mjsp-guia-ia']
-
-Só corpus_usuario
-  Total de fontes: 29
-  Para pais: 25
-  Para pais, em português: 21
-  Para pais, sobre IA: 4
-  Para pais, em português e sobre IA: 4
-    ['br-cert-cartilha', 'br-cert-fasciculos', 'br-secom-guia-telas', 'br-mjsp-guia-ia']
+Só corpus_usuario Total de fontes: 29 Para pais: 25 Para pais, em português: 21 Para pais, sobre IA: 4 Para pais, em português e sobre IA: 4 ['br-cert-cartilha', 'br-cert-fasciculos', 'br-secom-guia-telas', 'br-mjsp-guia-ia']
 ```
-
-

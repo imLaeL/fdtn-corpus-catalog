@@ -1,10 +1,13 @@
 import csv
 import json
+import os
 from jsonschema import Draft202012Validator
 
-with open("../catalogo_fontes.csv", encoding="utf-8-sig", newline="") as f:
+os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+with open("catalogo_fontes.csv", encoding="utf-8-sig", newline="") as f:
     fontes = list(csv.DictReader(f))
-with open("../schema/document.schema.json", encoding="utf-8") as f:
+with open("schema/document.schema.json", encoding="utf-8") as f:
     esquema = json.load(f)
 
 
