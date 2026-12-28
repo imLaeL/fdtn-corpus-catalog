@@ -172,6 +172,4 @@ with open(SAIDA, "w", encoding="utf-8", newline="") as arquivo:
 
 print(f"\nValores da minuta diferentes da planilha: {erros_minuta}")
 print(f"Valores da planilha de pais diferentes do portal: {divergencias}")
-if divergencias:
-    print("ATENÇÃO: não cite a planilha de pais antes de resolver essa diferença.")
 print(f"Resultados gravados em {SAIDA}")
