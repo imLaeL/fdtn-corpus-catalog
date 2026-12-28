@@ -1,6 +1,6 @@
 """Refaz os recortes da TIC Kids Online Brasil 2025 citados no artigo.
 
-Uso, na pasta principal do repositório:
+Uso (o arquivo deve ficar na pasta scripts/ do repositório):
     pip install openpyxl
     python scripts/recortes_tic_kids.py
 
@@ -13,12 +13,13 @@ O script:
 """
 import csv
 import glob
-import sys
 import os
+import sys
 from functools import lru_cache
 
 import openpyxl
 
+# Vai para a raiz do repositório, de onde quer que o script seja chamado
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 TOTAL, RURAL = "Total", "Rural"
@@ -80,7 +81,7 @@ PORTAL = {
 def livro(unidade, tipo):
     achados = glob.glob(f"tic_kids_online_brasil_2025_{unidade}_*/*_{tipo}_v1.0.xlsx")
     if len(achados) != 1:
-        sys.exit(f"Planilha não encontrada: {unidade}, {tipo}. Rode na pasta principal do repositório.")
+        sys.exit(f"Planilha não encontrada: {unidade}, {tipo}. O script deve ficar na pasta scripts/.")
     return openpyxl.load_workbook(achados[0], read_only=True)
 
 
@@ -129,6 +130,11 @@ def numero(valor):
     return "" if valor is None else f"{valor:.1f}".replace(".", ",")
 
 
+def ponto(valor):
+    """Número com ponto decimal, para o CSV."""
+    return "" if valor is None else f"{valor:.1f}"
+
+
 saida, erros_minuta, divergencias = [], 0, 0
 print("Quando o indicador soma duas respostas, a margem é um limite máximo.\n")
 for descricao, unidade, codigo, item, respostas, minuta in RECORTES:
@@ -150,16 +156,16 @@ for descricao, unidade, codigo, item, respostas, minuta in RECORTES:
             divergencias += not igual
             avisos.append("portal OK" if igual else f"PORTAL DIFERENTE: {oficial}")
         print(f"  {grupo:16} {numero(valor):>5}%  ± {numero(margem):>4}  {'; '.join(avisos)}")
-        saida.append([descricao, unidade, grupo, numero(valor), numero(margem),
+        saida.append([descricao, unidade, grupo, ponto(valor), ponto(margem),
                       "limite máximo" if len(partes) > 1 else "planilha",
-                      numero(texto), "" if oficial is None else oficial, "; ".join(avisos)])
+                      ponto(texto), "" if oficial is None else oficial, "; ".join(avisos)])
 
 print("\nBase de usuários de 9 a 17 anos")
 for unidade, codigo in [("criancas", "E1"), ("pais", "C1")]:
     print(f"  planilha de {unidade}: {base(unidade, codigo) / 1e6:.2f} milhões".replace(".", ","))
 
-with open(SAIDA, "w", encoding="utf-8-sig", newline="") as arquivo:
-    escritor = csv.writer(arquivo, delimiter=";")
+with open(SAIDA, "w", encoding="utf-8", newline="") as arquivo:
+    escritor = csv.writer(arquivo, lineterminator="\n")
     escritor.writerow(["indicador", "unidade", "grupo", "percentual", "margem_pp",
                        "tipo_margem", "minuta", "portal_cetic", "situacao"])
     escritor.writerows(saida)

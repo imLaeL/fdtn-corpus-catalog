@@ -1,89 +1,89 @@
-﻿indicador;unidade;grupo;percentual;margem_pp;tipo_margem;minuta;portal_cetic;situacao
-B3 Usa IA generativa para procurar informações;criancas;Total;42,4;3,9;planilha;;;
-B3 Usa IA generativa para procurar informações;criancas;Rural;34,3;9,8;planilha;;;
-B3 Usa IA generativa para procurar informações;criancas;De 9 a 10 anos;17,4;7,8;planilha;17,4;;minuta OK
-B3 Usa IA generativa para procurar informações;criancas;De 11 a 12 anos;33,3;8,7;planilha;;;
-B3 Usa IA generativa para procurar informações;criancas;De 13 a 14 anos;47,6;7,7;planilha;;;
-B3 Usa IA generativa para procurar informações;criancas;De 15 a 17 anos;60,4;8,2;planilha;60,4;;minuta OK
-E3A Pais ensinam jeitos seguros (sempre/quase sempre);criancas;Total;55,4;8,6;limite máximo;;;
-E3A Pais ensinam jeitos seguros (sempre/quase sempre);criancas;Rural;53,4;18,8;limite máximo;;;
-E3A Pais ensinam jeitos seguros (sempre/quase sempre);criancas;De 9 a 10 anos;72,2;19,2;limite máximo;72,2;;minuta OK
-E3A Pais ensinam jeitos seguros (sempre/quase sempre);criancas;De 11 a 12 anos;59,5;15,9;limite máximo;;;
-E3A Pais ensinam jeitos seguros (sempre/quase sempre);criancas;De 13 a 14 anos;56,9;13,4;limite máximo;;;
-E3A Pais ensinam jeitos seguros (sempre/quase sempre);criancas;De 15 a 17 anos;41,2;15,4;limite máximo;41,2;;minuta OK
-E3A Sentam junto, sem participar (sempre/quase sempre);criancas;Total;35,5;7,0;limite máximo;35,5;;minuta OK
-E3A Sentam junto, sem participar (sempre/quase sempre);criancas;Rural;34,6;12,1;limite máximo;;;
-E3A Sentam junto, sem participar (sempre/quase sempre);criancas;De 9 a 10 anos;34,5;13,8;limite máximo;;;
-E3A Sentam junto, sem participar (sempre/quase sempre);criancas;De 11 a 12 anos;44,0;15,1;limite máximo;;;
-E3A Sentam junto, sem participar (sempre/quase sempre);criancas;De 13 a 14 anos;33,9;11,2;limite máximo;;;
-E3A Sentam junto, sem participar (sempre/quase sempre);criancas;De 15 a 17 anos;31,7;13,8;limite máximo;;;
-E3A Sentam junto, participando (sempre/quase sempre);criancas;Total;25,1;4,9;limite máximo;25,1;;minuta OK
-E3A Sentam junto, participando (sempre/quase sempre);criancas;Rural;27,0;9,5;limite máximo;;;
-E3A Sentam junto, participando (sempre/quase sempre);criancas;De 9 a 10 anos;25,4;9,0;limite máximo;;;
-E3A Sentam junto, participando (sempre/quase sempre);criancas;De 11 a 12 anos;37,5;12,2;limite máximo;;;
-E3A Sentam junto, participando (sempre/quase sempre);criancas;De 13 a 14 anos;24,8;8,2;limite máximo;;;
-E3A Sentam junto, participando (sempre/quase sempre);criancas;De 15 a 17 anos;17,3;7,5;limite máximo;;;
-E1 Pais não sabem nada das atividades on-line;criancas;Total;9,6;3,1;planilha;;;
-E1 Pais não sabem nada das atividades on-line;criancas;Rural;10,3;6,2;planilha;;;
-E1 Pais não sabem nada das atividades on-line;criancas;De 9 a 10 anos;5,0;3,4;planilha;;;
-E1 Pais não sabem nada das atividades on-line;criancas;De 11 a 12 anos;5,6;3,7;planilha;;;
-E1 Pais não sabem nada das atividades on-line;criancas;De 13 a 14 anos;5,9;3,7;planilha;;;
-E1 Pais não sabem nada das atividades on-line;criancas;De 15 a 17 anos;17,5;9,5;planilha;17,5;;minuta OK
-G11 Já pediram foto ou vídeo sem roupa;criancas;Total;4,4;2,8;planilha;;;
-G11 Já pediram foto ou vídeo sem roupa;criancas;Rural;2,5;2,2;planilha;;;
-G11 Já pediram foto ou vídeo sem roupa;criancas;De 11 a 12 anos;1,5;2,3;planilha;;;
-G11 Já pediram foto ou vídeo sem roupa;criancas;De 13 a 14 anos;0,8;0,7;planilha;;;
-G11 Já pediram foto ou vídeo sem roupa;criancas;De 15 a 17 anos;8,6;6,3;planilha;8,6;;minuta OK
-D4 Primeiro resultado é sempre a melhor fonte;criancas;Total;43,0;5,3;planilha;43,0;;minuta OK
-D4 Primeiro resultado é sempre a melhor fonte;criancas;Rural;36,3;9,8;planilha;;;
-D4 Primeiro resultado é sempre a melhor fonte;criancas;De 11 a 12 anos;33,4;7,1;planilha;;;
-D4 Primeiro resultado é sempre a melhor fonte;criancas;De 13 a 14 anos;46,3;8,4;planilha;;;
-D4 Primeiro resultado é sempre a melhor fonte;criancas;De 15 a 17 anos;46,8;8,6;planilha;;;
-C1 Uso seguro, segundo os pais: sim;pais;Total;78,9;5,0;planilha;78,9;76;"minuta OK; PORTAL DIFERENTE: 76"
-C1 Uso seguro, segundo os pais: sim;pais;Rural;56,4;13,1;planilha;;;
-C1 Uso seguro, segundo os pais: sim;pais;De 9 a 10 anos;81,8;12,4;planilha;;;
-C1 Uso seguro, segundo os pais: sim;pais;De 11 a 12 anos;76,3;8,4;planilha;;;
-C1 Uso seguro, segundo os pais: sim;pais;De 13 a 14 anos;76,7;6,4;planilha;;;
-C1 Uso seguro, segundo os pais: sim;pais;De 15 a 17 anos;80,1;10,7;planilha;;;
-C1 Uso seguro, segundo os pais: não;pais;Total;17,8;4,6;planilha;17,8;21;"minuta OK; PORTAL DIFERENTE: 21"
-C1 Uso seguro, segundo os pais: não;pais;Rural;34,3;14,6;planilha;34,3;26;"minuta OK; PORTAL DIFERENTE: 26"
-C1 Uso seguro, segundo os pais: não;pais;De 9 a 10 anos;16,4;11,6;planilha;;;
-C1 Uso seguro, segundo os pais: não;pais;De 11 a 12 anos;20,2;8,4;planilha;;;
-C1 Uso seguro, segundo os pais: não;pais;De 13 a 14 anos;19,0;6,5;planilha;;;
-C1 Uso seguro, segundo os pais: não;pais;De 15 a 17 anos;16,6;8,9;planilha;;;
-F Pais usam bloqueio ou filtro de sites;pais;Total;34,1;6,0;planilha;;33;PORTAL DIFERENTE: 33
-F Pais usam bloqueio ou filtro de sites;pais;Rural;20,2;9,8;planilha;;;
-F Pais usam bloqueio ou filtro de sites;pais;De 9 a 10 anos;53,1;20,8;planilha;;47;PORTAL DIFERENTE: 47
-F Pais usam bloqueio ou filtro de sites;pais;De 11 a 12 anos;46,5;10,2;planilha;;44;PORTAL DIFERENTE: 44
-F Pais usam bloqueio ou filtro de sites;pais;De 13 a 14 anos;35,4;7,6;planilha;;36;PORTAL DIFERENTE: 36
-F Pais usam bloqueio ou filtro de sites;pais;De 15 a 17 anos;13,4;8,4;planilha;13,4;16;"minuta OK; PORTAL DIFERENTE: 16"
-D5 Fonte: familiares ou amigos;pais;Total;54,4;9,8;planilha;54,4;48;"minuta OK; PORTAL DIFERENTE: 48"
-D5 Fonte: familiares ou amigos;pais;Rural;47,5;14,1;planilha;;;
-D5 Fonte: familiares ou amigos;pais;De 9 a 10 anos;59,1;19,4;planilha;;;
-D5 Fonte: familiares ou amigos;pais;De 11 a 12 anos;53,9;12,6;planilha;;;
-D5 Fonte: familiares ou amigos;pais;De 13 a 14 anos;48,9;9,1;planilha;;;
-D5 Fonte: familiares ou amigos;pais;De 15 a 17 anos;55,3;19,5;planilha;;;
-D5 Fonte: mídia tradicional;pais;Total;44,0;9,8;planilha;44,0;42;"minuta OK; PORTAL DIFERENTE: 42"
-D5 Fonte: mídia tradicional;pais;Rural;35,4;13,6;planilha;;;
-D5 Fonte: mídia tradicional;pais;De 9 a 10 anos;31,6;19,9;planilha;;;
-D5 Fonte: mídia tradicional;pais;De 11 a 12 anos;50,9;11,0;planilha;;;
-D5 Fonte: mídia tradicional;pais;De 13 a 14 anos;47,5;8,1;planilha;;;
-D5 Fonte: mídia tradicional;pais;De 15 a 17 anos;45,4;23,9;planilha;;;
-D5 Fonte: a própria criança ou adolescente;pais;Total;43,6;6,9;planilha;43,6;50;"minuta OK; PORTAL DIFERENTE: 50"
-D5 Fonte: a própria criança ou adolescente;pais;Rural;54,9;12,1;planilha;;;
-D5 Fonte: a própria criança ou adolescente;pais;De 9 a 10 anos;36,6;20,8;planilha;;;
-D5 Fonte: a própria criança ou adolescente;pais;De 11 a 12 anos;54,3;10,8;planilha;;;
-D5 Fonte: a própria criança ou adolescente;pais;De 13 a 14 anos;58,9;9,8;planilha;;;
-D5 Fonte: a própria criança ou adolescente;pais;De 15 a 17 anos;31,5;16,1;planilha;;;
-D5 Fonte: governo;pais;Total;22,6;4,9;planilha;22,6;25;"minuta OK; PORTAL DIFERENTE: 25"
-D5 Fonte: governo;pais;Rural;26,7;13,1;planilha;;;
-D5 Fonte: governo;pais;De 9 a 10 anos;13,8;9,8;planilha;;;
-D5 Fonte: governo;pais;De 11 a 12 anos;34,7;10,8;planilha;;;
-D5 Fonte: governo;pais;De 13 a 14 anos;28,7;9,0;planilha;;;
-D5 Fonte: governo;pais;De 15 a 17 anos;16,9;10,5;planilha;;;
-D5 Fonte: organizações da sociedade civil;pais;Total;16,7;4,1;planilha;16,7;19;"minuta OK; PORTAL DIFERENTE: 19"
-D5 Fonte: organizações da sociedade civil;pais;Rural;24,8;13,5;planilha;;;
-D5 Fonte: organizações da sociedade civil;pais;De 9 a 10 anos;12,9;9,9;planilha;;;
-D5 Fonte: organizações da sociedade civil;pais;De 11 a 12 anos;28,7;11,6;planilha;;;
-D5 Fonte: organizações da sociedade civil;pais;De 13 a 14 anos;18,7;5,9;planilha;;;
-D5 Fonte: organizações da sociedade civil;pais;De 15 a 17 anos;10,5;7,3;planilha;;;
+indicador,unidade,grupo,percentual,margem_pp,tipo_margem,minuta,portal_cetic,situacao
+B3 Usa IA generativa para procurar informações,criancas,Total,42.4,3.9,planilha,,,
+B3 Usa IA generativa para procurar informações,criancas,Rural,34.3,9.8,planilha,,,
+B3 Usa IA generativa para procurar informações,criancas,De 9 a 10 anos,17.4,7.8,planilha,17.4,,minuta OK
+B3 Usa IA generativa para procurar informações,criancas,De 11 a 12 anos,33.3,8.7,planilha,,,
+B3 Usa IA generativa para procurar informações,criancas,De 13 a 14 anos,47.6,7.7,planilha,,,
+B3 Usa IA generativa para procurar informações,criancas,De 15 a 17 anos,60.4,8.2,planilha,60.4,,minuta OK
+E3A Pais ensinam jeitos seguros (sempre/quase sempre),criancas,Total,55.4,8.6,limite máximo,,,
+E3A Pais ensinam jeitos seguros (sempre/quase sempre),criancas,Rural,53.4,18.8,limite máximo,,,
+E3A Pais ensinam jeitos seguros (sempre/quase sempre),criancas,De 9 a 10 anos,72.2,19.2,limite máximo,72.2,,minuta OK
+E3A Pais ensinam jeitos seguros (sempre/quase sempre),criancas,De 11 a 12 anos,59.5,15.9,limite máximo,,,
+E3A Pais ensinam jeitos seguros (sempre/quase sempre),criancas,De 13 a 14 anos,56.9,13.4,limite máximo,,,
+E3A Pais ensinam jeitos seguros (sempre/quase sempre),criancas,De 15 a 17 anos,41.2,15.4,limite máximo,41.2,,minuta OK
+"E3A Sentam junto, sem participar (sempre/quase sempre)",criancas,Total,35.5,7.0,limite máximo,35.5,,minuta OK
+"E3A Sentam junto, sem participar (sempre/quase sempre)",criancas,Rural,34.6,12.1,limite máximo,,,
+"E3A Sentam junto, sem participar (sempre/quase sempre)",criancas,De 9 a 10 anos,34.5,13.8,limite máximo,,,
+"E3A Sentam junto, sem participar (sempre/quase sempre)",criancas,De 11 a 12 anos,44.0,15.1,limite máximo,,,
+"E3A Sentam junto, sem participar (sempre/quase sempre)",criancas,De 13 a 14 anos,33.9,11.2,limite máximo,,,
+"E3A Sentam junto, sem participar (sempre/quase sempre)",criancas,De 15 a 17 anos,31.7,13.8,limite máximo,,,
+"E3A Sentam junto, participando (sempre/quase sempre)",criancas,Total,25.1,4.9,limite máximo,25.1,,minuta OK
+"E3A Sentam junto, participando (sempre/quase sempre)",criancas,Rural,27.0,9.5,limite máximo,,,
+"E3A Sentam junto, participando (sempre/quase sempre)",criancas,De 9 a 10 anos,25.4,9.0,limite máximo,,,
+"E3A Sentam junto, participando (sempre/quase sempre)",criancas,De 11 a 12 anos,37.5,12.2,limite máximo,,,
+"E3A Sentam junto, participando (sempre/quase sempre)",criancas,De 13 a 14 anos,24.8,8.2,limite máximo,,,
+"E3A Sentam junto, participando (sempre/quase sempre)",criancas,De 15 a 17 anos,17.3,7.5,limite máximo,,,
+E1 Pais não sabem nada das atividades on-line,criancas,Total,9.6,3.1,planilha,,,
+E1 Pais não sabem nada das atividades on-line,criancas,Rural,10.3,6.2,planilha,,,
+E1 Pais não sabem nada das atividades on-line,criancas,De 9 a 10 anos,5.0,3.4,planilha,,,
+E1 Pais não sabem nada das atividades on-line,criancas,De 11 a 12 anos,5.6,3.7,planilha,,,
+E1 Pais não sabem nada das atividades on-line,criancas,De 13 a 14 anos,5.9,3.7,planilha,,,
+E1 Pais não sabem nada das atividades on-line,criancas,De 15 a 17 anos,17.5,9.5,planilha,17.5,,minuta OK
+G11 Já pediram foto ou vídeo sem roupa,criancas,Total,4.4,2.8,planilha,,,
+G11 Já pediram foto ou vídeo sem roupa,criancas,Rural,2.5,2.2,planilha,,,
+G11 Já pediram foto ou vídeo sem roupa,criancas,De 11 a 12 anos,1.5,2.3,planilha,,,
+G11 Já pediram foto ou vídeo sem roupa,criancas,De 13 a 14 anos,0.8,0.7,planilha,,,
+G11 Já pediram foto ou vídeo sem roupa,criancas,De 15 a 17 anos,8.6,6.3,planilha,8.6,,minuta OK
+D4 Primeiro resultado é sempre a melhor fonte,criancas,Total,43.0,5.3,planilha,43.0,,minuta OK
+D4 Primeiro resultado é sempre a melhor fonte,criancas,Rural,36.3,9.8,planilha,,,
+D4 Primeiro resultado é sempre a melhor fonte,criancas,De 11 a 12 anos,33.4,7.1,planilha,,,
+D4 Primeiro resultado é sempre a melhor fonte,criancas,De 13 a 14 anos,46.3,8.4,planilha,,,
+D4 Primeiro resultado é sempre a melhor fonte,criancas,De 15 a 17 anos,46.8,8.6,planilha,,,
+"C1 Uso seguro, segundo os pais: sim",pais,Total,78.9,5.0,planilha,78.9,76,minuta OK; PORTAL DIFERENTE: 76
+"C1 Uso seguro, segundo os pais: sim",pais,Rural,56.4,13.1,planilha,,,
+"C1 Uso seguro, segundo os pais: sim",pais,De 9 a 10 anos,81.8,12.4,planilha,,,
+"C1 Uso seguro, segundo os pais: sim",pais,De 11 a 12 anos,76.3,8.4,planilha,,,
+"C1 Uso seguro, segundo os pais: sim",pais,De 13 a 14 anos,76.7,6.4,planilha,,,
+"C1 Uso seguro, segundo os pais: sim",pais,De 15 a 17 anos,80.1,10.7,planilha,,,
+"C1 Uso seguro, segundo os pais: não",pais,Total,17.8,4.6,planilha,17.8,21,minuta OK; PORTAL DIFERENTE: 21
+"C1 Uso seguro, segundo os pais: não",pais,Rural,34.3,14.6,planilha,34.3,26,minuta OK; PORTAL DIFERENTE: 26
+"C1 Uso seguro, segundo os pais: não",pais,De 9 a 10 anos,16.4,11.6,planilha,,,
+"C1 Uso seguro, segundo os pais: não",pais,De 11 a 12 anos,20.2,8.4,planilha,,,
+"C1 Uso seguro, segundo os pais: não",pais,De 13 a 14 anos,19.0,6.5,planilha,,,
+"C1 Uso seguro, segundo os pais: não",pais,De 15 a 17 anos,16.6,8.9,planilha,,,
+F Pais usam bloqueio ou filtro de sites,pais,Total,34.1,6.0,planilha,,33,PORTAL DIFERENTE: 33
+F Pais usam bloqueio ou filtro de sites,pais,Rural,20.2,9.8,planilha,,,
+F Pais usam bloqueio ou filtro de sites,pais,De 9 a 10 anos,53.1,20.8,planilha,,47,PORTAL DIFERENTE: 47
+F Pais usam bloqueio ou filtro de sites,pais,De 11 a 12 anos,46.5,10.2,planilha,,44,PORTAL DIFERENTE: 44
+F Pais usam bloqueio ou filtro de sites,pais,De 13 a 14 anos,35.4,7.6,planilha,,36,PORTAL DIFERENTE: 36
+F Pais usam bloqueio ou filtro de sites,pais,De 15 a 17 anos,13.4,8.4,planilha,13.4,16,minuta OK; PORTAL DIFERENTE: 16
+D5 Fonte: familiares ou amigos,pais,Total,54.4,9.8,planilha,54.4,48,minuta OK; PORTAL DIFERENTE: 48
+D5 Fonte: familiares ou amigos,pais,Rural,47.5,14.1,planilha,,,
+D5 Fonte: familiares ou amigos,pais,De 9 a 10 anos,59.1,19.4,planilha,,,
+D5 Fonte: familiares ou amigos,pais,De 11 a 12 anos,53.9,12.6,planilha,,,
+D5 Fonte: familiares ou amigos,pais,De 13 a 14 anos,48.9,9.1,planilha,,,
+D5 Fonte: familiares ou amigos,pais,De 15 a 17 anos,55.3,19.5,planilha,,,
+D5 Fonte: mídia tradicional,pais,Total,44.0,9.8,planilha,44.0,42,minuta OK; PORTAL DIFERENTE: 42
+D5 Fonte: mídia tradicional,pais,Rural,35.4,13.6,planilha,,,
+D5 Fonte: mídia tradicional,pais,De 9 a 10 anos,31.6,19.9,planilha,,,
+D5 Fonte: mídia tradicional,pais,De 11 a 12 anos,50.9,11.0,planilha,,,
+D5 Fonte: mídia tradicional,pais,De 13 a 14 anos,47.5,8.1,planilha,,,
+D5 Fonte: mídia tradicional,pais,De 15 a 17 anos,45.4,23.9,planilha,,,
+D5 Fonte: a própria criança ou adolescente,pais,Total,43.6,6.9,planilha,43.6,50,minuta OK; PORTAL DIFERENTE: 50
+D5 Fonte: a própria criança ou adolescente,pais,Rural,54.9,12.1,planilha,,,
+D5 Fonte: a própria criança ou adolescente,pais,De 9 a 10 anos,36.6,20.8,planilha,,,
+D5 Fonte: a própria criança ou adolescente,pais,De 11 a 12 anos,54.3,10.8,planilha,,,
+D5 Fonte: a própria criança ou adolescente,pais,De 13 a 14 anos,58.9,9.8,planilha,,,
+D5 Fonte: a própria criança ou adolescente,pais,De 15 a 17 anos,31.5,16.1,planilha,,,
+D5 Fonte: governo,pais,Total,22.6,4.9,planilha,22.6,25,minuta OK; PORTAL DIFERENTE: 25
+D5 Fonte: governo,pais,Rural,26.7,13.1,planilha,,,
+D5 Fonte: governo,pais,De 9 a 10 anos,13.8,9.8,planilha,,,
+D5 Fonte: governo,pais,De 11 a 12 anos,34.7,10.8,planilha,,,
+D5 Fonte: governo,pais,De 13 a 14 anos,28.7,9.0,planilha,,,
+D5 Fonte: governo,pais,De 15 a 17 anos,16.9,10.5,planilha,,,
+D5 Fonte: organizações da sociedade civil,pais,Total,16.7,4.1,planilha,16.7,19,minuta OK; PORTAL DIFERENTE: 19
+D5 Fonte: organizações da sociedade civil,pais,Rural,24.8,13.5,planilha,,,
+D5 Fonte: organizações da sociedade civil,pais,De 9 a 10 anos,12.9,9.9,planilha,,,
+D5 Fonte: organizações da sociedade civil,pais,De 11 a 12 anos,28.7,11.6,planilha,,,
+D5 Fonte: organizações da sociedade civil,pais,De 13 a 14 anos,18.7,5.9,planilha,,,
+D5 Fonte: organizações da sociedade civil,pais,De 15 a 17 anos,10.5,7.3,planilha,,,
